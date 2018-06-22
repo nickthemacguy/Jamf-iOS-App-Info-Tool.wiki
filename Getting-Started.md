@@ -7,6 +7,7 @@ To get started follow the below instructions.
 
 ## Getting started 
 First, Download the ZIP of this repository by selecting "Clone or download" then "Download ZIP"
+![](https://github.com/nickthemacguy/Jamf-iOS-App-Info-Tool/blob/master/wiki-images/0%2C%20download.png)
 
 Once the ZIP file has downloaded, decompress it. 
 
